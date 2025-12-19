@@ -1,0 +1,308 @@
+Pstng Date,DocumentNo,Clrng doc.,Name of offsetting account,Amount in USD,Category,Z_Score,Iso_Score,Risk_Type,Priority
+2025-12-06,2000014650,,House Bank 1 - Clearing - EFT Payments,-24992.62,AP,-0.8859448206565234,-1,ml_anomaly,Medium
+2025-03-02,2000003118,,House Bank 1 - Clearing - Miscellaneous,-24152.85,AP,-0.8562527290552736,-1,ml_anomaly,Medium
+2025-04-01,2000000134,,House Bank 1 - Clearing - Miscellaneous,-23926.29,AP,-0.8482421544060492,-1,ml_anomaly,Medium
+2025-05-05,2000012008,,House Bank 1 - Clearing - Miscellaneous,76273.96,Other receipt,2.694579096017433,-1,ml_anomaly,Medium
+2025-07-07,2000017457,,House Bank 1 - Clearing - EFT Payments,-33070.59,Custom and Duty,-1.171560912196049,-1,ml_anomaly,Medium
+2025-02-03,2000005737,,House Bank 1 - Clearing - Miscellaneous,-153855.84,Loan payment and interest charges,-5.442214432897973,-1,"high_z_score, ml_anomaly",High
+2025-04-04,2000008969,,House Bank 1 - Clearing - Miscellaneous,-235430.7,Loan payment and interest charges,-8.32649014586596,-1,"high_z_score, ml_anomaly",High
+2025-03-05,2000011922,,House Bank 1 - Clearing - Miscellaneous,-177447.58,Loan payment and interest charges,-6.276357239991425,-1,"high_z_score, ml_anomaly",High
+2025-02-10,2000025978,,House Bank 1 - Clearing - EFT Payments,-337263.91,Loan payment and interest charges,-11.927048631367112,-1,"high_z_score, ml_anomaly",High
+2025-03-07,2000016983,,House Bank 1 - Clearing - EFT Payments,-151920.68,Loan payment and interest charges,-5.37379218873222,-1,"high_z_score, ml_anomaly",High
+2025-01-08,2000020018,,House Bank 1 - Clearing - EFT Payments,-147799.8,Loan payment and interest charges,-5.228088547928478,-1,"high_z_score, ml_anomaly",High
+2025-01-03,2000005454,,House Bank 1 - Clearing - Miscellaneous,193332.81,AR,6.833476766733172,-1,"high_z_score, ml_anomaly",High
+2025-01-03,2000005455,,House Bank 1 - Clearing - Miscellaneous,164571.94,AR,5.816566914545506,-1,"high_z_score, ml_anomaly",High
+2025-01-03,2000005456,,House Bank 1 - Clearing - Miscellaneous,123051.0,AR,4.348494044771645,-1,"high_z_score, ml_anomaly",High
+2025-03-04,2000008795,,House Bank 1 - Clearing - Miscellaneous,167114.23,AR,5.906455702614789,-1,"high_z_score, ml_anomaly",High
+2025-03-04,2000008796,,House Bank 1 - Clearing - Miscellaneous,161376.38,AR,5.703580191707956,-1,"high_z_score, ml_anomaly",High
+2025-03-04,2000008797,,House Bank 1 - Clearing - Miscellaneous,161959.77,AR,5.72420735071489,-1,"high_z_score, ml_anomaly",High
+2025-02-05,2000011803,,House Bank 1 - Clearing - Miscellaneous,249311.4,AR,8.81273468495936,-1,"high_z_score, ml_anomaly",High
+2025-05-06,2000014307,,House Bank 1 - Clearing - Miscellaneous,202219.27,AR,7.14767897011129,-1,"high_z_score, ml_anomaly",High
+2025-03-07,2000016841,,House Bank 1 - Clearing - EFT Receipts,57568.01,AR,2.0331851656693636,-1,ml_anomaly,Medium
+2025-09-05,2000012304,,House Bank 1 - Clearing - Miscellaneous,-27325.86,Custom and Duty,-0.9684421423132866,-1,ml_anomaly,Medium
+2025-09-06,2000015042,,House Bank 1 - Clearing - EFT Payments,-19130.33,Custom and Duty,-0.6786694337373783,-1,ml_anomaly,Medium
+2025-10-04,2000009232,,House Bank 1 - Clearing - Miscellaneous,-21546.23,Tax payable,-0.7640893988462286,-1,ml_anomaly,Medium
+2025-03-04,2000335910,,House Bank 2 - Clearing - Miscellaneous,-67559.96,AP,-2.3910156835136673,-1,ml_anomaly,Medium
+2025-03-04,2000335911,,House Bank 2 - Clearing - Miscellaneous,-47510.12,AP,-1.6821052843920008,-1,ml_anomaly,Medium
+2025-04-04,2000336007,,House Bank 2 - Clearing - Miscellaneous,-35102.88,AP,-1.2434174215263467,-1,ml_anomaly,Medium
+2025-10-04,2000336234,,House Bank 2 - Clearing - Miscellaneous,-126796.19,AP,-4.485455312546259,-1,"high_z_score, ml_anomaly",High
+2025-12-04,2000336466,,House Bank 2 - Clearing - Miscellaneous,-46364.4,AP,-1.6415955934178246,-1,ml_anomaly,Medium
+2025-04-10,2000349429,,House Bank 2 - Clearing - Miscellaneous,-74315.96,AP,-2.6298903406912797,-1,ml_anomaly,Medium
+2025-04-10,2000349430,,House Bank 2 - Clearing - Miscellaneous,-57050.63,AP,-2.0194330013176343,-1,ml_anomaly,Medium
+2025-04-10,2000349431,,House Bank 2 - Clearing - Miscellaneous,-68310.63,AP,-2.4175574299469886,-1,ml_anomaly,Medium
+2025-04-10,2000349459,,House Bank 2 - Clearing - Miscellaneous,-68310.63,AP,-2.4175574299469886,-1,ml_anomaly,Medium
+2025-04-10,2000349460,,House Bank 2 - Clearing - Miscellaneous,-57050.63,AP,-2.0194330013176343,-1,ml_anomaly,Medium
+2025-04-10,2000349461,,House Bank 2 - Clearing - Miscellaneous,-60803.96,AP,-2.1521410263360545,-1,ml_anomaly,Medium
+2025-04-10,2000349462,,House Bank 2 - Clearing - Miscellaneous,-67559.96,AP,-2.3910156835136673,-1,ml_anomaly,Medium
+2025-04-10,2000349463,,House Bank 2 - Clearing - Miscellaneous,-54047.97,AP,-1.9132667227325355,-1,ml_anomaly,Medium
+2025-04-10,2000349465,,House Bank 2 - Clearing - Miscellaneous,-52546.64,AP,-1.8601835834399858,-1,ml_anomaly,Medium
+2025-04-10,2000349466,,House Bank 2 - Clearing - Miscellaneous,-72814.62,AP,-2.5768068478246366,-1,ml_anomaly,Medium
+2025-04-10,2000349467,,House Bank 2 - Clearing - Miscellaneous,-72814.62,AP,-2.5768068478246366,-1,ml_anomaly,Medium
+2025-04-10,2000349468,,House Bank 2 - Clearing - Miscellaneous,-62305.3,AP,-2.205224519202697,-1,ml_anomaly,Medium
+2025-04-10,2000349469,,House Bank 2 - Clearing - Miscellaneous,-63806.63,AP,-2.2583076584952466,-1,ml_anomaly,Medium
+2025-05-10,2000349611,,House Bank 2 - Clearing - Miscellaneous,-24687.58,AP,-0.8751593965260529,-1,ml_anomaly,Medium
+2025-06-10,2000349647,,House Bank 2 - Clearing - Miscellaneous,-73565.29,AP,-2.603348594257958,-1,ml_anomaly,Medium
+2025-06-10,2000349648,,House Bank 2 - Clearing - Miscellaneous,-54189.8,AP,-1.918281464092438,-1,ml_anomaly,Medium
+2025-06-10,2000349665,,House Bank 2 - Clearing - Miscellaneous,-20329.63,AP,-0.7210735747014265,-1,ml_anomaly,Medium
+2025-10-10,2000349828,,House Bank 2 - Clearing - Miscellaneous,-57050.63,AP,-2.0194330013176343,-1,ml_anomaly,Medium
+2025-10-10,2000349829,,House Bank 2 - Clearing - Miscellaneous,-24529.09,AP,-0.8695556007273436,-1,ml_anomaly,Medium
+2025-11-10,2000349948,,House Bank 2 - Clearing - Miscellaneous,-47340.77,AP,-1.6761175071283787,-1,ml_anomaly,Medium
+2025-02-01,2000329710,,House Bank 2 - Clearing - Miscellaneous,-25862.42,AP,-0.9166986952588156,-1,ml_anomaly,Medium
+2025-09-01,2000330033,,House Bank 2 - Clearing - Miscellaneous,-31854.52,AP,-1.128563827478172,-1,ml_anomaly,Medium
+2025-10-01,2000330247,,House Bank 2 - Clearing - Miscellaneous,-58348.98,AP,-2.0653392936720683,-1,ml_anomaly,Medium
+2025-02-03,2000333838,,House Bank 2 - Clearing - Miscellaneous,-32977.41,AP,-1.168266308798209,-1,ml_anomaly,Medium
+2025-02-03,2000333862,,House Bank 2 - Clearing - Miscellaneous,-23639.9,AP,-0.838116145958877,-1,ml_anomaly,Medium
+2025-10-03,2000334250,,House Bank 2 - Clearing - Miscellaneous,-21975.45,AP,-0.7792655060625956,-1,ml_anomaly,Medium
+2025-10-03,2000334253,,House Bank 2 - Clearing - Miscellaneous,-38691.59,AP,-1.370304909827097,-1,ml_anomaly,Medium
+2025-06-07,2000342751,,House Bank 2 - Clearing - Miscellaneous,-32473.82,AP,-1.1504606710527865,-1,ml_anomaly,Medium
+2025-07-07,2000342796,,House Bank 2 - Clearing - Miscellaneous,-31016.82,AP,-1.0989449257141568,-1,ml_anomaly,Medium
+2025-07-07,2000342817,,House Bank 2 - Clearing - Miscellaneous,-50469.71,AP,-1.7867487193588878,-1,ml_anomaly,Medium
+2025-10-07,2000342914,,House Bank 2 - Clearing - Miscellaneous,-33129.54,AP,-1.1736452314738202,-1,ml_anomaly,Medium
+2025-12-07,2000343201,,House Bank 2 - Clearing - Miscellaneous,-48302.43,AP,-1.7101193133482462,-1,ml_anomaly,Medium
+2025-02-08,2000344698,,House Bank 2 - Clearing - Miscellaneous,-55549.3,AP,-1.966349862025085,-1,ml_anomaly,Medium
+2025-02-08,2000344703,,House Bank 2 - Clearing - Miscellaneous,-21448.95,AP,-0.7606498300702905,-1,ml_anomaly,Medium
+2025-04-08,2000344831,,House Bank 2 - Clearing - Miscellaneous,-66809.29,AP,-2.3644739370803456,-1,ml_anomaly,Medium
+2025-04-08,2000344832,,House Bank 2 - Clearing - Miscellaneous,-58551.97,AP,-2.072516494184277,-1,ml_anomaly,Medium
+2025-04-08,2000344833,,House Bank 2 - Clearing - Miscellaneous,-72814.62,AP,-2.5768068478246366,-1,ml_anomaly,Medium
+2025-04-08,2000344834,,House Bank 2 - Clearing - Miscellaneous,-63806.63,AP,-2.2583076584952466,-1,ml_anomaly,Medium
+2025-04-08,2000344835,,House Bank 2 - Clearing - Miscellaneous,-62305.3,AP,-2.205224519202697,-1,ml_anomaly,Medium
+2025-04-08,2000344836,,House Bank 2 - Clearing - Miscellaneous,-57801.3,AP,-2.0459747477509556,-1,ml_anomaly,Medium
+2025-04-08,2000344837,,House Bank 2 - Clearing - Miscellaneous,-52546.64,AP,-1.8601835834399858,-1,ml_anomaly,Medium
+2025-04-08,2000344838,,House Bank 2 - Clearing - Miscellaneous,-66673.74,AP,-2.359681240250798,-1,ml_anomaly,Medium
+2025-04-08,2000344846,,House Bank 2 - Clearing - Miscellaneous,-59302.63,AP,-2.099057887043505,-1,ml_anomaly,Medium
+2025-04-08,2000344847,,House Bank 2 - Clearing - Miscellaneous,-65150.74,AP,-2.305831905898888,-1,ml_anomaly,Medium
+2025-08-08,2000345054,,House Bank 2 - Clearing - Miscellaneous,-18835.42,AP,-0.6682421801630369,-1,ml_anomaly,Medium
+2025-11-08,2000345324,,House Bank 2 - Clearing - Miscellaneous,-68310.63,AP,-2.4175574299469886,-1,ml_anomaly,Medium
+2025-11-08,2000345325,,House Bank 2 - Clearing - Miscellaneous,-64643.43,AP,-2.2878947385908988,-1,ml_anomaly,Medium
+2025-12-06,2000340598,,House Bank 2 - Clearing - Miscellaneous,-30135.84,AP,-1.0677957552759785,-1,ml_anomaly,Medium
+2025-02-02,2000331682,,House Bank 2 - Clearing - Miscellaneous,-18995.84,AP,-0.67391421576168,-1,ml_anomaly,Medium
+2025-02-02,2000331691,,House Bank 2 - Clearing - Miscellaneous,-34185.34,AP,-1.210975584204448,-1,ml_anomaly,Medium
+2025-06-02,2000331809,,House Bank 2 - Clearing - Miscellaneous,-23909.95,AP,-0.8476644143382159,-1,ml_anomaly,Medium
+2025-08-02,2000331977,,House Bank 2 - Clearing - Miscellaneous,-20399.33,AP,-0.7235379861290878,-1,ml_anomaly,Medium
+2025-10-02,2000332059,,House Bank 2 - Clearing - Miscellaneous,-40403.3,AP,-1.4308265408865244,-1,ml_anomaly,Medium
+2025-01-09,2000347009,,House Bank 2 - Clearing - Miscellaneous,-57801.3,AP,-2.0459747477509556,-1,ml_anomaly,Medium
+2025-01-09,2000347010,,House Bank 2 - Clearing - Miscellaneous,-59302.63,AP,-2.099057887043505,-1,ml_anomaly,Medium
+2025-05-09,2000347276,,House Bank 2 - Clearing - Miscellaneous,-58551.97,AP,-2.072516494184277,-1,ml_anomaly,Medium
+2025-05-09,2000347277,,House Bank 2 - Clearing - Miscellaneous,-65387.59,AP,-2.3142063082897284,-1,ml_anomaly,Medium
+2025-11-09,2000347587,,House Bank 2 - Clearing - Miscellaneous,-32836.75,AP,-1.1632929356071782,-1,ml_anomaly,Medium
+2025-12-09,2000347779,,House Bank 2 - Clearing - Miscellaneous,-21776.32,AP,-0.7722247851502542,-1,ml_anomaly,Medium
+2025-02-05,2000337984,,House Bank 2 - Clearing - Miscellaneous,-391154.67,AP,-13.832486289750916,-1,"high_z_score, ml_anomaly",High
+2025-03-05,2000338055,,House Bank 2 - Clearing - Miscellaneous,-18918.36,AP,-0.671174723689726,-1,ml_anomaly,Medium
+2025-04-05,2000338110,,House Bank 2 - Clearing - Miscellaneous,-63055.96,AP,-2.2317659120619253,-1,ml_anomaly,Medium
+2025-04-05,2000338111,,House Bank 2 - Clearing - Miscellaneous,-68310.63,AP,-2.4175574299469886,-1,ml_anomaly,Medium
+2025-09-05,2000338341,,House Bank 2 - Clearing - Miscellaneous,-39896.41,AP,-1.4129042236904379,-1,ml_anomaly,Medium
+2025-10-05,2000338504,,House Bank 2 - Clearing - Miscellaneous,-42435.52,AP,-1.502680575198171,-1,ml_anomaly,Medium
+2025-04-10,2000349505,,House Bank 4 - Clearing - Miscellaneous,-213435.24,AP,-7.548787664077344,-1,"high_z_score, ml_anomaly",High
+2025-07-07,2000342819,,House Bank 4 - Clearing - Miscellaneous,45688.37,Other receipt,1.613151871946236,-1,ml_anomaly,Medium
+2025-04-10,2000349498,,House Bank 4 - Clearing - Miscellaneous,-161351.0,Tax payable,-5.707223872727954,-1,"high_z_score, ml_anomaly",High
+2025-04-10,2000349507,,House Bank 4 - Clearing - Miscellaneous,-240134.25,Tax payable,-8.492795488341946,-1,"high_z_score, ml_anomaly",High
+2025-10-10,2000349841,,House Bank 4 - Clearing - Miscellaneous,-45832.9,Tax payable,-1.6228031303790589,-1,ml_anomaly,Medium
+2025-02-05,2000337940,,House Bank 4 - Clearing - Miscellaneous,386993.45,AR,13.6808152789885,-1,"high_z_score, ml_anomaly",High
+2025-10-08,2000345233,,House Bank 4 - Clearing - Miscellaneous,62077.57,AR,2.192631524316769,-1,ml_anomaly,Medium
+2025-10-01,2000330258,,House Bank 4 - Clearing - Miscellaneous,57107.51,AR,2.016903078690339,-1,ml_anomaly,Medium
+2025-09-02,2000331999,,House Bank 4 - Clearing - Miscellaneous,45640.51,AR,1.611459666337515,-1,ml_anomaly,Medium
+2025-12-06,2000340619,,House Bank 4 - Clearing - Miscellaneous,91731.41,AR,3.2411144822800266,-1,"high_z_score, ml_anomaly",High
+2025-09-06,2000340539,,House Bank 4 - Clearing - Miscellaneous,46579.19,AR,1.644648959291849,-1,ml_anomaly,Medium
+2025-10-04,2000336237,,House Bank 4 - Clearing - Miscellaneous,126796.19,AR,4.480914260478428,-1,"high_z_score, ml_anomaly",High
+2025-11-07,2000343027,,House Bank 4 - Clearing - Miscellaneous,49110.7,AR,1.734156594488962,-1,ml_anomaly,Medium
+2025-12-07,2000343083,,House Bank 4 - Clearing - Miscellaneous,42264.63,AR,1.4920972954564078,-1,ml_anomaly,Medium
+2025-04-10,2000349486,,House Bank 4 - Clearing - Miscellaneous,64557.29,AR,2.2803079992866433,-1,ml_anomaly,Medium
+2025-04-10,2000349487,,House Bank 4 - Clearing - Miscellaneous,60803.96,AR,2.147599974268223,-1,ml_anomaly,Medium
+2025-04-10,2000349488,,House Bank 4 - Clearing - Miscellaneous,66058.63,AR,2.333391492153286,-1,ml_anomaly,Medium
+2025-04-10,2000349489,,House Bank 4 - Clearing - Miscellaneous,68310.63,AR,2.4130163778791567,-1,ml_anomaly,Medium
+2025-04-10,2000349491,,House Bank 4 - Clearing - Miscellaneous,74315.96,AR,2.6253492886234477,-1,ml_anomaly,Medium
+2025-04-10,2000349492,,House Bank 4 - Clearing - Miscellaneous,72814.62,AR,2.572265795756805,-1,ml_anomaly,Medium
+2025-04-10,2000349493,,House Bank 4 - Clearing - Miscellaneous,67559.96,AR,2.3864746314458354,-1,ml_anomaly,Medium
+2025-04-10,2000349495,,House Bank 4 - Clearing - Miscellaneous,68310.63,AR,2.4130163778791567,-1,ml_anomaly,Medium
+2025-04-10,2000349496,,House Bank 4 - Clearing - Miscellaneous,71313.29,AR,2.519182656464255,-1,ml_anomaly,Medium
+2025-04-10,2000349497,,House Bank 4 - Clearing - Miscellaneous,54047.97,AR,1.9087256706647038,-1,ml_anomaly,Medium
+2025-10-10,2000349839,,House Bank 4 - Clearing - Miscellaneous,57801.3,AR,2.041433695683124,-1,ml_anomaly,Medium
+2025-10-08,2000345232,,House Bank 4 - Clearing - Miscellaneous,52546.64,AR,1.855642531372154,-1,ml_anomaly,Medium
+2025-02-03,2000333869,,House Bank 2 - Clearing - Miscellaneous,-58551.97,AP,-2.072516494184277,-1,ml_anomaly,Medium
+2025-02-03,2000333870,,House Bank 2 - Clearing - Miscellaneous,-59302.63,AP,-2.099057887043505,-1,ml_anomaly,Medium
+2025-02-03,2000333871,,House Bank 2 - Clearing - Miscellaneous,-66809.29,AP,-2.3644739370803456,-1,ml_anomaly,Medium
+2025-02-03,2000333872,,House Bank 2 - Clearing - Miscellaneous,-74315.96,AP,-2.6298903406912797,-1,ml_anomaly,Medium
+2025-02-03,2000333873,,House Bank 2 - Clearing - Miscellaneous,-57050.63,AP,-2.0194330013176343,-1,ml_anomaly,Medium
+2025-02-03,2000333874,,House Bank 2 - Clearing - Miscellaneous,-60053.3,AP,-2.1255996334768263,-1,ml_anomaly,Medium
+2025-02-03,2000333875,,House Bank 2 - Clearing - Miscellaneous,-69811.96,AP,-2.470640569239538,-1,ml_anomaly,Medium
+2025-02-03,2000333876,,House Bank 2 - Clearing - Miscellaneous,-70562.62,AP,-2.497181962098766,-1,ml_anomaly,Medium
+2025-02-03,2000333877,,House Bank 2 - Clearing - Miscellaneous,-50286.01,AP,-1.780253563271924,-1,ml_anomaly,Medium
+2025-02-03,2000333878,,House Bank 2 - Clearing - Miscellaneous,-60803.96,AP,-2.1521410263360545,-1,ml_anomaly,Medium
+2025-02-03,2000333879,,House Bank 2 - Clearing - Miscellaneous,-66809.29,AP,-2.3644739370803456,-1,ml_anomaly,Medium
+2025-02-03,2000333880,,House Bank 2 - Clearing - Miscellaneous,-64557.29,AP,-2.2848490513544752,-1,ml_anomaly,Medium
+2025-02-03,2000333881,,House Bank 2 - Clearing - Miscellaneous,-66058.63,AP,-2.337932544221118,-1,ml_anomaly,Medium
+2025-02-03,2000333882,,House Bank 2 - Clearing - Miscellaneous,-63806.63,AP,-2.2583076584952466,-1,ml_anomaly,Medium
+2025-02-03,2000333883,,House Bank 2 - Clearing - Miscellaneous,-69061.29,AP,-2.4440988228062164,-1,ml_anomaly,Medium
+2025-02-03,2000333884,,House Bank 2 - Clearing - Miscellaneous,-58551.97,AP,-2.072516494184277,-1,ml_anomaly,Medium
+2025-02-03,2000333885,,House Bank 2 - Clearing - Miscellaneous,-35294.74,AP,-1.2502010940731343,-1,ml_anomaly,Medium
+2025-02-03,2000333886,,House Bank 2 - Clearing - Miscellaneous,-74315.96,AP,-2.6298903406912797,-1,ml_anomaly,Medium
+2025-02-03,2000333887,,House Bank 2 - Clearing - Miscellaneous,-69811.96,AP,-2.470640569239538,-1,ml_anomaly,Medium
+2025-02-03,2000333888,,House Bank 2 - Clearing - Miscellaneous,-67559.96,AP,-2.3910156835136673,-1,ml_anomaly,Medium
+2025-02-03,2000333889,,House Bank 2 - Clearing - Miscellaneous,-69061.29,AP,-2.4440988228062164,-1,ml_anomaly,Medium
+2025-02-03,2000333890,,House Bank 2 - Clearing - Miscellaneous,-57801.3,AP,-2.0459747477509556,-1,ml_anomaly,Medium
+2025-02-03,2000333891,,House Bank 2 - Clearing - Miscellaneous,-63806.63,AP,-2.2583076584952466,-1,ml_anomaly,Medium
+2025-02-03,2000333892,,House Bank 2 - Clearing - Miscellaneous,-52334.13,AP,-1.8526697803913157,-1,ml_anomaly,Medium
+2025-10-02,2000332046,,House Bank 2 - Clearing - Miscellaneous,-62305.3,AP,-2.205224519202697,-1,ml_anomaly,Medium
+2025-10-02,2000332047,,House Bank 2 - Clearing - Miscellaneous,-32300.23,AP,-1.144322978373766,-1,ml_anomaly,Medium
+2025-10-02,2000332048,,House Bank 2 - Clearing - Miscellaneous,-68310.63,AP,-2.4175574299469886,-1,ml_anomaly,Medium
+2025-10-02,2000332049,,House Bank 2 - Clearing - Miscellaneous,-20743.29,AP,-0.735699520629208,-1,ml_anomaly,Medium
+2025-10-08,2000345291,,House Bank 2 - Clearing - Miscellaneous,-66809.29,AP,-2.3644739370803456,-1,ml_anomaly,Medium
+2025-10-08,2000345292,,House Bank 2 - Clearing - Miscellaneous,-57892.56,AP,-2.0492014649229553,-1,ml_anomaly,Medium
+2025-10-01,2000330267,,House Bank 4 - Clearing - Miscellaneous,-42741.31,AP,-1.5134925173856109,-1,ml_anomaly,Medium
+2025-10-10,2000349830,,House Bank 1 - Clearing - Miscellaneous,-34462.17,Payroll,-1.2207635758187878,-1,ml_anomaly,Medium
+2025-10-05,2000338527,,House Bank 1 - Clearing - Miscellaneous,-31199.87,Payroll,-1.1054170994850807,-1,ml_anomaly,Medium
+2025-10-05,2000338528,,House Bank 1 - Clearing - Miscellaneous,-51328.79,Payroll,-1.8171235625335687,-1,ml_anomaly,Medium
+2025-12-06,2000340574,,House Bank 1 - Clearing - Miscellaneous,-44250.04,Payroll,-1.5668373015069221,-1,ml_anomaly,Medium
+2025-10-08,2000345277,,House Bank 1 - Clearing - Miscellaneous,-39611.6,Payroll,-1.402834079949947,-1,ml_anomaly,Medium
+2025-11-09,2000347539,,House Bank 1 - Clearing - Miscellaneous,-41882.84,Payroll,-1.4831392422305982,-1,ml_anomaly,Medium
+2025-10-01,2000330249,,House Bank 1 - Clearing - Miscellaneous,-38486.89,Payroll,-1.3630672481449986,-1,ml_anomaly,Medium
+2025-10-02,2000332124,,House Bank 1 - Clearing - Miscellaneous,-39611.27,Payroll,-1.4028224120048804,-1,ml_anomaly,Medium
+2025-10-03,2000334283,,House Bank 1 - Clearing - Miscellaneous,-36991.89,Payroll,-1.3102079212532682,-1,ml_anomaly,Medium
+2025-10-04,2000336211,,House Bank 1 - Clearing - Miscellaneous,-32060.08,Payroll,-1.1358318965322618,-1,ml_anomaly,Medium
+2025-10-07,2000342930,,House Bank 1 - Clearing - Miscellaneous,-42830.74,Payroll,-1.5166545304986059,-1,ml_anomaly,Medium
+2025-11-10,2000349954,,House Bank 4 - Clearing - Miscellaneous,46025.75,Other receipt,1.6250807546932138,-1,ml_anomaly,Medium
+2025-12-01,2000330504,,House Bank 4 - Clearing - Miscellaneous,80412.16,Other receipt,2.840895127150114,-1,ml_anomaly,Medium
+2025-10-02,2000332113,,House Bank 4 - Clearing - Miscellaneous,-30660.47,Tax payable,-1.0863453129129073,-1,ml_anomaly,Medium
+2025-10-04,2000336238,,House Bank 4 - Clearing - Miscellaneous,-117110.12,Tax payable,-4.1429809711240635,-1,"high_z_score, ml_anomaly",High
+2025-02-05,2000337942,,House Bank 4 - Clearing - Miscellaneous,-245126.92,Tax payable,-8.66932336499247,-1,"high_z_score, ml_anomaly",High
+2025-10-05,2000338513,,House Bank 4 - Clearing - Miscellaneous,-42589.99,Tax payable,-1.508142234211526,-1,ml_anomaly,Medium
+2025-02-05,2000337947,,House Bank 4 - Clearing - Miscellaneous,-81960.56,Tax payable,-2.900183591765876,-1,ml_anomaly,Medium
+2025-12-06,2000340606,,House Bank 4 - Clearing - Miscellaneous,-22589.4,Tax payable,-0.8009731874974971,-1,ml_anomaly,Medium
+2025-10-07,2000342919,,House Bank 4 - Clearing - Miscellaneous,-24812.53,Tax payable,-0.8795773048171042,-1,ml_anomaly,Medium
+2025-10-08,2000345234,,House Bank 4 - Clearing - Miscellaneous,-24859.05,Tax payable,-0.8812221314973739,-1,ml_anomaly,Medium
+2025-10-08,2000345236,,House Bank 4 - Clearing - Miscellaneous,-76772.68,Tax payable,-2.716753595247434,-1,ml_anomaly,Medium
+2025-11-09,2000347545,,House Bank 4 - Clearing - Miscellaneous,-29492.71,Tax payable,-1.0450563446379326,-1,ml_anomaly,Medium
+2025-11-01,2000330273,,House Bank 4 - Clearing - Miscellaneous,50669.97,AR,1.7892883420758976,-1,ml_anomaly,Medium
+2025-05-10,2000349629,,House Bank 4 - Clearing - Miscellaneous,-18673.73,Tax payable,-0.6625252406545928,-1,ml_anomaly,Medium
+2025-11-10,2000349955,,House Bank 4 - Clearing - Miscellaneous,-26154.44,Tax payable,-0.9270237659203027,-1,ml_anomaly,Medium
+2025-11-10,2000349956,,House Bank 4 - Clearing - Miscellaneous,-20274.91,Tax payable,-0.7191388172649613,-1,ml_anomaly,Medium
+2025-12-07,2000343088,,House Bank 4 - Clearing - Miscellaneous,-23521.23,Tax payable,-0.8339202821981802,-1,ml_anomaly,Medium
+2025-05-10,2000010960,,House Bank 1 - Clearing - EFT Payments,-19242.03,AP,-0.6826188563553088,-1,ml_anomaly,Medium
+2025-09-10,2000011052,,House Bank 1 - Clearing - EFT Payments,-20327.85,Statutory contribution,-0.7210106385128865,-1,ml_anomaly,Medium
+2025-08-03,2000001334,,House Bank 1 - Clearing - EFT Receipts,43361.52,Other receipt,1.5308804841348493,-1,ml_anomaly,Medium
+2025-12-04,2000002233,,House Bank 1 - Clearing - EFT Receipts,85318.38,Other receipt,3.0143663557673355,-1,"high_z_score, ml_anomaly",High
+2025-02-05,2000003946,,House Bank 1 - Clearing - EFT Payments,-26474.15,Non Netting AP,-0.9383278832450889,-1,ml_anomaly,Medium
+2025-05-05,2000004008,,House Bank 1 - Clearing - EFT Payments,-31211.92,Statutory contribution,-1.1058431562670508,-1,ml_anomaly,Medium
+2025-06-07,2000006701,,House Bank 1 - Clearing - EFT Payments,-19365.42,Statutory contribution,-0.6869816070878644,-1,ml_anomaly,Medium
+2025-01-08,2000007847,,House Bank 1 - Clearing - EFT Payments,-23958.49,Statutory contribution,-0.8493806629852558,-1,ml_anomaly,Medium
+2025-07-09,2000009763,,House Bank 1 - Clearing - EFT Payments,-21860.81,Statutory contribution,-0.7752121326613461,-1,ml_anomaly,Medium
+2025-06-03,2000001143,,House Bank 1 - Clearing - EFT Payments,-18326.3,Statutory contribution,-0.650241015944229,-1,ml_anomaly,Medium
+2025-05-07,2000004306,,House Bank 1 - Clearing - EFT Payments,-18199.61,Statutory contribution,-0.6457615857610095,-1,ml_anomaly,Medium
+2025-06-09,2000006037,,House Bank 1 - Clearing - EFT Payments,-19726.66,Statutory contribution,-0.6997541176205525,-1,ml_anomaly,Medium
+2025-02-03,2000001672,,House Bank 1 - Clearing - EFT Receipts,699255.43,AR,24.721589912218583,-1,"high_z_score, ml_anomaly",High
+2025-06-06,2000010196,,House Bank 1 - Clearing - Miscellaneous,-27443.24,AP,-0.9725923950159965,-1,ml_anomaly,Medium
+2025-12-04,2000006010,,House Bank 1 - Clearing - Miscellaneous,-22118.47,AP,-0.7843223227395556,-1,ml_anomaly,Medium
+2025-11-08,2000014726,,House Bank 1 - Clearing - EFT Payments,-37008.86,Payroll,-1.3108079364889555,-1,ml_anomaly,Medium
+2025-12-05,2000007962,,House Bank 1 - Clearing - Miscellaneous,-39750.17,Payroll,-1.407733556155557,-1,ml_anomaly,Medium
+2025-02-06,2000010020,,House Bank 1 - Clearing - Miscellaneous,-142483.54,Loan payment,-5.040119367205114,-1,"high_z_score, ml_anomaly",High
+2025-03-05,2000007417,,House Bank 1 - Clearing - Miscellaneous,-176751.74,Loan payment,-6.251754140309591,-1,"high_z_score, ml_anomaly",High
+2025-03-10,2000018555,,House Bank 1 - Clearing - EFT Payments,-321399.59,Loan payment,-11.366127375985833,-1,"high_z_score, ml_anomaly",High
+2025-04-09,2000016253,,House Bank 1 - Clearing - EFT Payments,-265488.32,Loan payment,-9.389249718553192,-1,"high_z_score, ml_anomaly",High
+2025-02-10,2000018443,,House Bank 1 - Clearing - EFT Receipts,164677.2,AR,5.820288635447596,-1,"high_z_score, ml_anomaly",High
+2025-01-02,2000001819,,House Bank 1 - Clearing - Miscellaneous,158174.49,AR,5.590369656469585,-1,"high_z_score, ml_anomaly",High
+2025-01-03,2000003552,,House Bank 1 - Clearing - Miscellaneous,198979.06,AR,7.033113538948847,-1,"high_z_score, ml_anomaly",High
+2025-01-03,2000003553,,House Bank 1 - Clearing - Miscellaneous,54214.79,AR,1.9146239936828164,-1,ml_anomaly,Medium
+2025-03-05,2000007451,,House Bank 1 - Clearing - Miscellaneous,165693.21,AR,5.85621211686249,-1,"high_z_score, ml_anomaly",High
+2025-03-05,2000007452,,House Bank 1 - Clearing - Miscellaneous,69241.82,AR,2.4459408438378927,-1,ml_anomaly,Medium
+2025-01-06,2000009957,,House Bank 1 - Clearing - Miscellaneous,178380.79,AR,6.304812075849099,-1,"high_z_score, ml_anomaly",High
+2025-01-06,2000009958,,House Bank 1 - Clearing - Miscellaneous,61068.27,AR,2.156945291118225,-1,ml_anomaly,Medium
+2025-01-08,2000013949,,House Bank 1 - Clearing - EFT Receipts,217795.99,AR,7.698431434580156,-1,"high_z_score, ml_anomaly",High
+2025-01-08,2000013950,,House Bank 1 - Clearing - EFT Receipts,45254.37,AR,1.5978067563134528,-1,ml_anomaly,Medium
+2025-04-09,2000016215,,House Bank 1 - Clearing - EFT Receipts,338210.31,AR,11.955969831453352,-1,"high_z_score, ml_anomaly",High
+2025-04-09,2000016216,,House Bank 1 - Clearing - EFT Receipts,48653.48,AR,1.7179904798124157,-1,ml_anomaly,Medium
+2025-07-04,2000058481,,House Bank 1 - Clearing - Miscellaneous,-18262.46,AP,-0.6479837989350197,-1,ml_anomaly,Medium
+2025-12-05,2000060010,,House Bank 1 - Clearing - Miscellaneous,-29960.16,AP,-1.0615841656115377,-1,ml_anomaly,Medium
+2025-06-10,2000067829,,House Bank 1 - Clearing - EFT Payments,-23796.36,AP,-0.8436481662167231,-1,ml_anomaly,Medium
+2025-09-01,2000054539,,House Bank 1 - Clearing - Miscellaneous,-25629.82,Tax payable,-0.9084745618574669,-1,ml_anomaly,Medium
+2025-09-02,2000055908,,House Bank 1 - Clearing - Miscellaneous,-23928.6,Tax payable,-0.848323830021514,-1,ml_anomaly,Medium
+2025-07-04,2000058482,,House Bank 1 - Clearing - Miscellaneous,-53610.26,Tax payable,-1.8977904311112783,-1,ml_anomaly,Medium
+2025-09-05,2000059816,,House Bank 1 - Clearing - Miscellaneous,-18239.46,Tax payable,-0.6471705785213007,-1,ml_anomaly,Medium
+2025-03-07,2000062562,,House Bank 1 - Clearing - EFT Receipts,766383.36,AR,27.095059608161854,-1,"high_z_score, ml_anomaly",High
+2025-08-09,2000066311,,House Bank 1 - Clearing - EFT Payments,-110902.33,Tax payable,-3.9234895992944883,-1,"high_z_score, ml_anomaly",High
+2025-07-08,2000064447,,House Bank 1 - Clearing - EFT Payments,-20851.58,Tax payable,-0.7395283744814525,-1,ml_anomaly,Medium
+2025-11-04,2000058731,,House Bank 1 - Clearing - Miscellaneous,798646.6,AR,28.235804189931986,-1,"high_z_score, ml_anomaly",High
+2025-05-01,2000054460,,House Bank 1 - Clearing - Miscellaneous,-20197.43,Custom and Duty,-0.7163993251930073,-1,ml_anomaly,Medium
+2025-11-04,2000058760,,House Bank 1 - Clearing - Miscellaneous,-29459.06,Custom and Duty,-1.0438665678152526,-1,ml_anomaly,Medium
+2025-12-06,2000061528,,House Bank 1 - Clearing - EFT Payments,-19753.58,Custom and Duty,-0.7007059390786966,-1,ml_anomaly,Medium
+2025-07-08,2000064475,,House Bank 1 - Clearing - EFT Payments,-29464.72,Custom and Duty,-1.044066690751846,-1,ml_anomaly,Medium
+2025-12-09,2000066587,,House Bank 1 - Clearing - EFT Payments,-27981.95,Custom and Duty,-0.9916397849757584,-1,ml_anomaly,Medium
+2025-12-06,2000210256,,House Bank 1 - Clearing - EFT Payments,-40584.53,AP,-1.4372343641725365,-1,ml_anomaly,Medium
+2025-12-06,2000210261,,House Bank 1 - Clearing - EFT Payments,-36244.07,AP,-1.2837669434364294,-1,ml_anomaly,Medium
+2025-12-06,2000210262,,House Bank 1 - Clearing - EFT Payments,-41608.57,AP,-1.4734417655840466,-1,ml_anomaly,Medium
+2025-01-09,2000218689,,House Bank 1 - Clearing - EFT Payments,-25162.92,AP,-0.8919661874589726,-1,ml_anomaly,Medium
+2025-08-09,2000219404,,House Bank 1 - Clearing - EFT Payments,-69218.8,AP,-2.4496679683438196,-1,ml_anomaly,Medium
+2025-08-09,2000219428,,House Bank 1 - Clearing - EFT Payments,-21799.31,AP,-0.7730376519898803,-1,ml_anomaly,Medium
+2025-03-07,2000212512,,House Bank 1 - Clearing - EFT Payments,-23111.21,AP,-0.819423037240222,-1,ml_anomaly,Medium
+2025-07-07,2000213073,,House Bank 1 - Clearing - EFT Payments,-20540.89,AP,-0.7285431809884814,-1,ml_anomaly,Medium
+2025-12-07,2000213323,,House Bank 1 - Clearing - EFT Payments,-33390.55,AP,-1.1828738688731584,-1,ml_anomaly,Medium
+2025-12-07,2000213341,,House Bank 1 - Clearing - EFT Payments,-37751.73,AP,-1.3370738951297982,-1,ml_anomaly,Medium
+2025-01-08,2000215193,,House Bank 1 - Clearing - EFT Payments,-25856.04,AP,-0.916473114987532,-1,ml_anomaly,Medium
+2025-07-08,2000215591,,House Bank 1 - Clearing - EFT Payments,-66713.16,AP,-2.361075029325094,-1,ml_anomaly,Medium
+2025-10-08,2000216185,,House Bank 1 - Clearing - EFT Payments,-22017.64,AP,-0.7807572351606303,-1,ml_anomaly,Medium
+2025-10-08,2000216223,,House Bank 1 - Clearing - EFT Payments,-33914.25,AP,-1.2013905441194455,-1,ml_anomaly,Medium
+2025-03-10,2000222068,,House Bank 1 - Clearing - EFT Payments,-22405.87,AP,-0.7944840421701129,-1,ml_anomaly,Medium
+2025-11-10,2000222868,,House Bank 1 - Clearing - EFT Payments,-26710.3,AP,-0.9466775354494247,-1,ml_anomaly,Medium
+2025-03-02,2000198546,,House Bank 1 - Clearing - Miscellaneous,-19100.8,AP,-0.6776253294409816,-1,ml_anomaly,Medium
+2025-10-02,2000199211,,House Bank 1 - Clearing - Miscellaneous,-27517.49,AP,-0.975217682655937,-1,ml_anomaly,Medium
+2025-07-06,2000210037,,House Bank 1 - Clearing - Miscellaneous,-32542.3,AP,-1.1528819464411113,-1,ml_anomaly,Medium
+2025-11-04,2000204697,,House Bank 1 - Clearing - Miscellaneous,-75484.91,AP,-2.6712213842833115,-1,ml_anomaly,Medium
+2025-12-04,2000204799,,House Bank 1 - Clearing - Miscellaneous,-23151.96,AP,-0.8208638516688762,-1,ml_anomaly,Medium
+2025-12-04,2000204813,,House Bank 1 - Clearing - Miscellaneous,-35326.0,AP,-1.251306366687606,-1,ml_anomaly,Medium
+2025-12-04,2000204846,,House Bank 1 - Clearing - Miscellaneous,-25421.01,AP,-0.9010915812231778,-1,ml_anomaly,Medium
+2025-09-06,2000210288,,House Bank 1 - Clearing - EFT Payments,-25071.29,AP,-0.888726388045535,-1,ml_anomaly,Medium
+2025-11-01,2000196582,,House Bank 1 - Clearing - Miscellaneous,-18269.41,AP,-0.6482295329296,-1,ml_anomaly,Medium
+2025-11-04,2000204719,,House Bank 1 - Clearing - Miscellaneous,-18583.65,AP,-0.6593402452255581,-1,ml_anomaly,Medium
+2025-01-06,2000209545,,House Bank 1 - Clearing - Miscellaneous,-1044717.67,AP,-36.94078077894154,-1,"high_z_score, ml_anomaly",High
+2025-04-07,2000212735,,House Bank 1 - Clearing - Cheques Issued,-753525.68,AP,-26.644986405922488,-1,"high_z_score, ml_anomaly",High
+2025-12-01,2000196680,,House Bank 1 - Clearing - Miscellaneous,-35914.5,AP,-1.272114202056023,-1,ml_anomaly,Medium
+2025-10-02,2000199206,,House Bank 1 - Clearing - Miscellaneous,-46065.11,AP,-1.6310134743907838,-1,ml_anomaly,Medium
+2025-11-05,2000207451,,House Bank 1 - Clearing - Miscellaneous,-36989.2,AP,-1.3101128098222723,-1,ml_anomaly,Medium
+2025-12-10,2000222952,,House Bank 1 - Clearing - EFT Payments,-35644.56,AP,-1.2625698229917062,-1,ml_anomaly,Medium
+2025-12-06,2000210254,,House Bank 1 - Clearing - EFT Payments,-46137.22,AP,-1.6335630971748392,-1,ml_anomaly,Medium
+2025-11-07,2000213257,,House Bank 1 - Clearing - EFT Payments,-43203.56,AP,-1.5298364798308968,-1,ml_anomaly,Medium
+2025-11-08,2000216257,,House Bank 1 - Clearing - EFT Payments,-36371.88,AP,-1.288285973918056,-1,ml_anomaly,Medium
+2025-11-09,2000219487,,House Bank 1 - Clearing - EFT Payments,-38200.7,AP,-1.3529483111796845,-1,ml_anomaly,Medium
+2025-03-10,2000222046,,House Bank 1 - Clearing - EFT Receipts,188336.54,AR,6.656821603409195,-1,"high_z_score, ml_anomaly",High
+2025-03-01,2000195876,,House Bank 1 - Clearing - Miscellaneous,164157.31,AR,5.801906671930711,-1,"high_z_score, ml_anomaly",High
+2025-01-02,2000198369,,House Bank 1 - Clearing - Miscellaneous,152553.27,AR,5.391617880208494,-1,"high_z_score, ml_anomaly",High
+2025-01-03,2000201385,,House Bank 1 - Clearing - Miscellaneous,2519503.65,AR,89.08085124002481,-1,"high_z_score, ml_anomaly",High
+2025-02-03,2000201436,,House Bank 1 - Clearing - Miscellaneous,146481.0,AR,5.176918144486188,-1,"high_z_score, ml_anomaly",High
+2025-06-04,2000204433,,House Bank 1 - Clearing - Miscellaneous,1845657.85,AR,65.25540948964385,-1,"high_z_score, ml_anomaly",High
+2025-06-04,2000204434,,House Bank 1 - Clearing - Miscellaneous,1450479.96,AR,51.28294308971457,-1,"high_z_score, ml_anomaly",High
+2025-02-05,2000206449,,House Bank 1 - Clearing - Miscellaneous,2451145.47,AR,86.66388309129991,-1,"high_z_score, ml_anomaly",High
+2025-03-05,2000206517,,House Bank 1 - Clearing - Miscellaneous,130201.79,AR,4.601327453563696,-1,"high_z_score, ml_anomaly",High
+2025-05-06,2000209729,,House Bank 1 - Clearing - Miscellaneous,177556.47,AR,6.275666256221412,-1,"high_z_score, ml_anomaly",High
+2025-03-07,2000212503,,House Bank 1 - Clearing - EFT Receipts,186469.44,AR,6.590805784519865,-1,"high_z_score, ml_anomaly",High
+2025-03-08,2000215337,,House Bank 1 - Clearing - EFT Receipts,169540.03,AR,5.992225706075631,-1,"high_z_score, ml_anomaly",High
+2025-04-09,2000218884,,House Bank 1 - Clearing - EFT Receipts,175141.95,AR,6.190295084337385,-1,"high_z_score, ml_anomaly",High
+2025-10-08,2000016274,,House Bank 2 - Clearing - Miscellaneous,-18225.93,AP,-0.6466921927735783,-1,ml_anomaly,Medium
+2025-02-10,2000020851,,House Bank 2 - Clearing - Miscellaneous,178160.61,AR,6.297027081471158,-1,"high_z_score, ml_anomaly",High
+2025-06-10,2000021353,,House Bank 2 - Clearing - Miscellaneous,188564.97,AR,6.664898296413796,-1,"high_z_score, ml_anomaly",High
+2025-09-10,2000021533,,House Bank 2 - Clearing - Miscellaneous,220410.34,AR,7.790868077563029,-1,"high_z_score, ml_anomaly",High
+2025-09-01,2000000806,,House Bank 2 - Clearing - Miscellaneous,141533.99,AR,5.002004687143941,-1,"high_z_score, ml_anomaly",High
+2025-09-01,2000000807,,House Bank 2 - Clearing - Miscellaneous,82287.5,AR,2.907202291092012,-1,ml_anomaly,Medium
+2025-11-01,2000000948,,House Bank 2 - Clearing - Miscellaneous,49144.3,AR,1.7353446034411777,-1,ml_anomaly,Medium
+2025-03-02,2000002658,,House Bank 2 - Clearing - Miscellaneous,124899.69,AR,4.4138589337559075,-1,"high_z_score, ml_anomaly",High
+2025-06-02,2000002753,,House Bank 2 - Clearing - Miscellaneous,63038.51,AR,2.2266078732019463,-1,ml_anomaly,Medium
+2025-06-02,2000002754,,House Bank 2 - Clearing - Miscellaneous,105913.48,AR,3.742555735879627,-1,"high_z_score, ml_anomaly",High
+2025-08-02,2000002857,,House Bank 2 - Clearing - Miscellaneous,46406.04,AR,1.638526823872917,-1,ml_anomaly,Medium
+2025-03-04,2000005826,,House Bank 2 - Clearing - Miscellaneous,198390.54,AR,7.012304996432244,-1,"high_z_score, ml_anomaly",High
+2025-04-04,2000005867,,House Bank 2 - Clearing - Miscellaneous,44165.74,AR,1.559315619835764,-1,ml_anomaly,Medium
+2025-07-04,2000006174,,House Bank 2 - Clearing - Miscellaneous,108765.12,AR,3.843382338513429,-1,"high_z_score, ml_anomaly",High
+2025-11-04,2000006323,,House Bank 2 - Clearing - Miscellaneous,138965.31,AR,4.911182817043439,-1,"high_z_score, ml_anomaly",High
+2025-04-05,2000008057,,House Bank 2 - Clearing - Miscellaneous,72973.77,AR,2.5778929274456472,-1,ml_anomaly,Medium
+2025-05-05,2000008186,,House Bank 2 - Clearing - Miscellaneous,175680.28,AR,6.2093290384816155,-1,"high_z_score, ml_anomaly",High
+2025-08-05,2000008409,,House Bank 2 - Clearing - Miscellaneous,84736.07,AR,2.993777382762437,-1,ml_anomaly,Medium
+2025-12-05,2000008828,,House Bank 2 - Clearing - Miscellaneous,238074.8,AR,8.41543761970744,-1,"high_z_score, ml_anomaly",High
+2025-02-06,2000010297,,House Bank 2 - Clearing - Miscellaneous,226148.25,AR,7.993745709914419,-1,"high_z_score, ml_anomaly",High
+2025-05-06,2000010490,,House Bank 2 - Clearing - Miscellaneous,139317.73,AR,4.9236434752261715,-1,"high_z_score, ml_anomaly",High
+2025-09-06,2000010924,,House Bank 2 - Clearing - Miscellaneous,131693.86,AR,4.6540831832461995,-1,"high_z_score, ml_anomaly",High
+2025-03-07,2000013014,,House Bank 2 - Clearing - Miscellaneous,163571.31,AR,5.781187230085525,-1,"high_z_score, ml_anomaly",High
+2025-10-07,2000013580,,House Bank 2 - Clearing - Miscellaneous,105950.81,AR,3.743875627968502,-1,"high_z_score, ml_anomaly",High
+2025-11-07,2000013651,,House Bank 2 - Clearing - Miscellaneous,284325.48,AR,10.05074184250665,-1,"high_z_score, ml_anomaly",High
+2025-04-08,2000015806,,House Bank 2 - Clearing - Miscellaneous,190882.04,AR,6.7468238887623055,-1,"high_z_score, ml_anomaly",High
+2025-07-08,2000015940,,House Bank 2 - Clearing - Miscellaneous,243147.28,AR,8.59478737119357,-1,"high_z_score, ml_anomaly",High
+2025-08-08,2000015994,,House Bank 2 - Clearing - Miscellaneous,77393.91,AR,2.734177626554151,-1,ml_anomaly,Medium
+2025-06-09,2000018754,,House Bank 2 - Clearing - Miscellaneous,237354.51,AR,8.389970031368415,-1,"high_z_score, ml_anomaly",High
+2025-08-09,2000018943,,House Bank 2 - Clearing - Miscellaneous,150713.46,AR,5.326566965018745,-1,"high_z_score, ml_anomaly",High
+2025-11-09,2000019117,,House Bank 2 - Clearing - Miscellaneous,191664.42,AR,6.774486818644281,-1,"high_z_score, ml_anomaly",High
